@@ -1,0 +1,4 @@
+# build output of mayhem/build.sh
+/build-fuzz/
+/build-tests/
+/out/

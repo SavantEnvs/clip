@@ -1,0 +1,9 @@
+project: savantenvs/clip
+target: clip-get-text
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/clip-get-text/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/clip-get-text
+    libfuzzer: true
+    timeout: 10

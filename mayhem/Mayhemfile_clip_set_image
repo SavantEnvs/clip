@@ -1,0 +1,9 @@
+project: savantenvs/clip
+target: clip-set-image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/clip-set-image/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/clip-set-image
+    libfuzzer: true
+    timeout: 10

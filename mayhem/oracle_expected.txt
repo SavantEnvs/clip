@@ -1,0 +1,19 @@
+set_text: 1
+get_text: 1 'hello clip'
+has text: 1
+has image: 0
+foreign get_text: 1 'foreign text over INCR'
+has image: 1
+foreign get_image_spec: 1
+foreign spec: 5x3 bpp=32 bpr=20 masks=ff/ff00/ff0000/0 shifts=0/8/16/0
+foreign get_image: 1
+foreign pixels: 00c80000 00c80028 00c80050 00c80078 00c800a0 00c85000 00c85028 00c85050 00c85078 00c850a0 00c8a000 00c8a028 00c8a050 00c8a078 00c8a0a0
+set_image: 1
+peer TARGETS: 1 (4 atoms, png listed: 1)
+peer image/png: 1 signature: 89 50 4e 47 0d 0a 1a 0a
+get_image: 1
+own spec: 3x2 bpp=32 bpr=12 masks=ff/ff00/ff0000/ff000000 shifts=0/8/16/24
+own pixels: ffff0000 ff00ff00 ff0000ff 7fff0000 7f00ff00 7f0000ff
+roundtrip get_image: 1
+roundtrip pixels: ffff0000 ff00ff00 ff0000ff 7fff0000 7f00ff00 7f0000ff
+clear: 1
